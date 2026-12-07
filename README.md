@@ -9,7 +9,7 @@ Currently building **[Elaris](https://github.com/elarisbrowser/elaris)**, an ind
 
 - [Elaris](https://github.com/elarisbrowser/elaris) — An independent web browser.
 - [poly-ui](https://github.com/monolabsdev/poly-ui) — A local-first AI desktop app.
-- [recorder](https://github.com/TheoSlater/recorder) — An experimental screen recorder built in Rust. (honestly just use [cap](https://cap.so/)
+- [recorder](https://github.com/TheoSlater/recorder) — An experimental screen recorder built in Rust. (honestly just use [cap](https://cap.so/))
 - [supertonic-rs](https://github.com/TheoSlater/supertonic-rs) — Rust SDK for Supertonic.
 
 Mostly working with Rust, TypeScript and native desktop technologies.
